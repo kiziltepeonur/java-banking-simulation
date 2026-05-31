@@ -4,7 +4,7 @@ import analytics.BankAnalytics;
 import models.Hesap;
 import models.Islem;
 import service.DataGeneratorService;
-import util.DataManager;
+import datamanager.DataManager;
 import util.InputUtil;
 
 public class BankApp {
